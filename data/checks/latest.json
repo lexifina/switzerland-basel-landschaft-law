@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-27T07:11:51Z",
+ "generated": "2026-11-28T08:34:15Z",
  "latest": {
   "lexwork-basel-landschaft|switzerland/basel-landschaft/acts": {
    "attempt": 1,
@@ -13,52 +13,54 @@
     "unreadable": 0
    },
    "census": {
-    "checked": 124,
-    "current": 859,
+    "checked": 125,
+    "current": 858,
     "gone": 0,
     "held": 859,
     "not_at_source": 0,
     "out_of_scope": 1,
-    "pending": 0,
+    "pending": 1,
     "repo": 859,
     "source_in_scope": 859
    },
-   "check_id": "ch-lexwork-basel-landschaft-20261127T054352Z",
+   "check_id": "ch-lexwork-basel-landschaft-20261128T054239Z",
    "commits": null,
    "corpus": "switzerland/basel-landschaft/acts",
    "error": null,
-   "finished": "2026-11-27T05:49:39Z",
+   "finished": "2026-11-28T05:47:17Z",
    "flags": [
     {
-     "detail": "2 of 286 texts differ from the source",
+     "detail": "2 of 191 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
-   "gap": 0,
-   "note": "bl.clex.ch: index of 860 acts (860 in force); held 859; 0 in force and in scope not held yet, 1 out of scope (land-use plans, concessions, directives, forms: as the builder), 0 published only as PDF; 124 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
-   "outcome": "no-change",
+   "gap": 1,
+   "note": "bl.clex.ch: index of 860 acts (860 in force); held 859; 0 in force and in scope not held yet, 1 out of scope (land-use plans, concessions, directives, forms: as the builder), 0 published only as PDF; 125 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
+   "outcome": "changed",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 334,
+   "requests": 266,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
     "added": [],
-    "changed": [],
+    "changed": [
+     "700.11"
+    ],
     "removed": []
    },
    "snapshot": "860 entries, 860 in force (bl.clex.ch)",
    "source": "lexwork-basel-landschaft",
-   "started": "2026-11-27T05:43:52Z",
+   "started": "2026-11-28T05:42:39Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
     "letters_check_dropped": {},
     "new": 0,
-    "nothing_new": 1,
+    "nothing_new": 3,
     "parts": [],
     "pdf_only": 0,
     "re_read": 0,
@@ -71,14 +73,14 @@
      "113.11 (113-11): tip 113-11/art-002.md"
     ],
     "held": 859,
-    "method": "each act compared this check (124 of 859: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from bl.clex.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
+    "method": "each act compared this check (125 of 859: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from bl.clex.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
     "not_compared": {
-     "50-verify-489.json": 31
+     "50-verify-489.json": 54
     },
     "not_compared_why": "acts held from parts built by another route (not the collection's XHTML through the builder's parse), e.g. a verification pass or PDF annexes",
     "ok": false,
-    "swept": 124,
-    "versions_checked": 286,
+    "swept": 125,
+    "versions_checked": 191,
     "versions_differ": 2
    }
   }
