@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T08:34:15Z",
+ "generated": "2026-11-29T06:58:03Z",
  "latest": {
   "lexwork-basel-landschaft|switzerland/basel-landschaft/acts": {
    "attempt": 1,
@@ -23,14 +23,14 @@
     "repo": 859,
     "source_in_scope": 859
    },
-   "check_id": "ch-lexwork-basel-landschaft-20261128T054239Z",
+   "check_id": "ch-lexwork-basel-landschaft-20261129T053445Z",
    "commits": null,
    "corpus": "switzerland/basel-landschaft/acts",
    "error": null,
-   "finished": "2026-11-28T05:47:17Z",
+   "finished": "2026-11-29T05:39:32Z",
    "flags": [
     {
-     "detail": "2 of 191 texts differ from the source",
+     "detail": "2 of 272 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
@@ -42,19 +42,19 @@
     "changed": [],
     "removed": []
    },
-   "requests": 266,
+   "requests": 276,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
     "added": [],
     "changed": [
-     "700.11"
+     "790.506"
     ],
     "removed": []
    },
    "snapshot": "860 entries, 860 in force (bl.clex.ch)",
    "source": "lexwork-basel-landschaft",
-   "started": "2026-11-28T05:42:39Z",
+   "started": "2026-11-29T05:34:45Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -74,13 +74,11 @@
     ],
     "held": 859,
     "method": "each act compared this check (125 of 859: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from bl.clex.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
-    "not_compared": {
-     "50-verify-489.json": 54
-    },
-    "not_compared_why": "acts held from parts built by another route (not the collection's XHTML through the builder's parse), e.g. a verification pass or PDF annexes",
+    "not_compared": {},
+    "not_compared_why": null,
     "ok": false,
     "swept": 125,
-    "versions_checked": 191,
+    "versions_checked": 272,
     "versions_differ": 2
    }
   }
