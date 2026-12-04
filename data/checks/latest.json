@@ -1,19 +1,21 @@
 {
- "generated": "2026-12-03T06:24:20Z",
+ "generated": "2026-12-04T06:28:42Z",
  "latest": {
   "lexwork-basel-landschaft|switzerland/basel-landschaft/acts": {
    "attempt": 1,
    "audit": {
-    "examples": [],
-    "match_neither": 0,
-    "match_new": 5,
+    "examples": [
+     "645.1: 92% of the held version's words found in the collection's PDF"
+    ],
+    "match_neither": 1,
+    "match_new": 4,
     "match_old": 0,
     "method": "the collection's PDF of the act's current version (its pdf_link, a second rendering of the same text), its words against the words of the version held here (97% or more found = agrees)",
     "sampled": 5,
     "unreadable": 0
    },
    "census": {
-    "checked": 126,
+    "checked": 125,
     "current": 859,
     "gone": 0,
     "held": 859,
@@ -23,26 +25,30 @@
     "repo": 859,
     "source_in_scope": 859
    },
-   "check_id": "ch-lexwork-basel-landschaft-20261203T054034Z",
+   "check_id": "ch-lexwork-basel-landschaft-20261204T054148Z",
    "commits": null,
    "corpus": "switzerland/basel-landschaft/acts",
    "error": null,
-   "finished": "2026-12-03T05:43:14Z",
+   "finished": "2026-12-04T05:44:28Z",
    "flags": [
     {
-     "detail": "3 of 215 texts differ from the source",
+     "detail": "3 of 302 texts differ from the source",
      "flag": "verify-differ"
+    },
+    {
+     "detail": "1 of 5 read again by a second route disagree",
+     "flag": "audit-disagrees"
     }
    ],
    "gap": 0,
-   "note": "bl.clex.ch: index of 860 acts (860 in force); held 859; 0 in force and in scope not held yet, 1 out of scope (land-use plans, concessions, directives, forms: as the builder), 0 published only as PDF; 126 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
+   "note": "bl.clex.ch: index of 860 acts (860 in force); held 859; 0 in force and in scope not held yet, 1 out of scope (land-use plans, concessions, directives, forms: as the builder), 0 published only as PDF; 125 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "no-change",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 134,
+   "requests": 133,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -52,7 +58,7 @@
    },
    "snapshot": "860 entries, 860 in force (bl.clex.ch)",
    "source": "lexwork-basel-landschaft",
-   "started": "2026-12-03T05:40:34Z",
+   "started": "2026-12-04T05:41:48Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -67,19 +73,19 @@
    "verify": {
     "cycle_days": 7,
     "examples": [
+     "520.11 (520-11-wildtier-und-jagdverordnung-wjv): tip 520-11-wildtier-und-jagdverordnung-wjv/art-002.md",
      "180 (180-gemeindegesetz-gemg): 2026-01-01",
-     "113.11 (113-11): tip 113-11/art-002.md",
-     "520.11 (520-11-wildtier-und-jagdverordnung-wjv): tip 520-11-wildtier-und-jagdverordnung-wjv/art-002.md"
+     "113.11 (113-11): tip 113-11/art-002.md"
     ],
     "held": 859,
-    "method": "each act compared this check (126 of 859: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from bl.clex.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
+    "method": "each act compared this check (125 of 859: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from bl.clex.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
     "not_compared": {
-     "50-verify-489.json": 49
+     "50-verify-489.json": 31
     },
     "not_compared_why": "acts held from parts built by another route (not the collection's XHTML through the builder's parse), e.g. a verification pass or PDF annexes",
     "ok": false,
-    "swept": 126,
-    "versions_checked": 215,
+    "swept": 125,
+    "versions_checked": 302,
     "versions_differ": 3
    }
   }
