@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Basel Landschaft only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-04 05:44 UTC, Basel Landschaft: systematic collection (bl.clex.ch): 133 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason. Flags: `verify-differ`, `audit-disagrees`.
+**Last check:** 2026-12-05 05:41 UTC, Basel Landschaft: systematic collection (bl.clex.ch): 134 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason. Flags: `verify-differ`.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Basel Landschaft: systematic collection (bl.clex.ch)](https://bl.clex.ch/) | `<act>/` | daily | 2026-12-04 05:44 UTC | no change | watched |
+| [Basel Landschaft: systematic collection (bl.clex.ch)](https://bl.clex.ch/) | `<act>/` | daily | 2026-12-05 05:41 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-05 05:39](checks/2026-12.md#ch-lexwork-basel-landschaft-20261205t053919z) | lexwork-basel-landschaft | 134 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
 | [2026-12-04 05:41](checks/2026-12.md#ch-lexwork-basel-landschaft-20261204t054148z) | lexwork-basel-landschaft | 133 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` `audit-disagrees` | — |
 | [2026-12-03 05:40](checks/2026-12.md#ch-lexwork-basel-landschaft-20261203t054034z) | lexwork-basel-landschaft | 134 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
 | [2026-12-02 05:36](checks/2026-12.md#ch-lexwork-basel-landschaft-20261202t053633z) | lexwork-basel-landschaft | 133 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
