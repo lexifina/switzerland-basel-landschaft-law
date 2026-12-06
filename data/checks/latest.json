@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T06:22:13Z",
+ "generated": "2026-12-06T06:31:54Z",
  "latest": {
   "lexwork-basel-landschaft|switzerland/basel-landschaft/acts": {
    "attempt": 1,
@@ -23,14 +23,14 @@
     "repo": 859,
     "source_in_scope": 859
    },
-   "check_id": "ch-lexwork-basel-landschaft-20261205T053919Z",
+   "check_id": "ch-lexwork-basel-landschaft-20261206T054829Z",
    "commits": null,
    "corpus": "switzerland/basel-landschaft/acts",
    "error": null,
-   "finished": "2026-12-05T05:41:58Z",
+   "finished": "2026-12-06T05:51:18Z",
    "flags": [
     {
-     "detail": "3 of 198 texts differ from the source",
+     "detail": "3 of 281 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
@@ -52,7 +52,7 @@
    },
    "snapshot": "860 entries, 860 in force (bl.clex.ch)",
    "source": "lexwork-basel-landschaft",
-   "started": "2026-12-05T05:39:19Z",
+   "started": "2026-12-06T05:48:29Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -73,13 +73,11 @@
     ],
     "held": 859,
     "method": "each act compared this check (126 of 859: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from bl.clex.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
-    "not_compared": {
-     "50-verify-489.json": 54
-    },
-    "not_compared_why": "acts held from parts built by another route (not the collection's XHTML through the builder's parse), e.g. a verification pass or PDF annexes",
+    "not_compared": {},
+    "not_compared_why": null,
     "ok": false,
     "swept": 126,
-    "versions_checked": 198,
+    "versions_checked": 281,
     "versions_differ": 3
    }
   }
