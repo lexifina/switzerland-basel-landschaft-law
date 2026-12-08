@@ -1,11 +1,11 @@
 {
-  "path": "ch-bl",
-  "code": "CH-BL",
-  "name": "Basel-Landschaft",
-  "level": "canton",
-  "parent": "ch",
-  "repo": "https://github.com/lexifina/switzerland-basel-landschaft-law",
-  "build": "built: 854 acts, 1921 versions from the Basel-Landschaft systematic collection; current-text additions await earlier versions",
-  "language": "de",
-  "sources": 1
+ "path": "switzerland/basel-landschaft",
+ "code": "CH-BL",
+ "name": "Basel-Landschaft",
+ "level": "canton",
+ "parent": "switzerland",
+ "repo": "https://github.com/lexifina/switzerland-basel-landschaft-law",
+ "build": "built: 854 acts, 1921 versions from the Basel-Landschaft systematic collection; current-text additions await earlier versions",
+ "language": "de",
+ "sources": 1
 }

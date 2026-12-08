@@ -944,6 +944,12 @@
     "934-12-vereinbarung-sanitatsdienst"
    ],
    "sha256": "4b6afbb166cdf3c685558418909517fbf543c303284cf09da3502709eb629fa3"
+  },
+  "95-watch-20261208-001.json": {
+   "acts": [
+    "140-50-vodit"
+   ],
+   "sha256": "e63cc4380e3a240edfb8e5bdbcccb60f7419c9d4d19f405182d1506c213044c4"
   }
  },
  "schema": 1

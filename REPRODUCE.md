@@ -1,6 +1,6 @@
 # How this repository was made (Basel-Landschaft)
 
-This file is written by the build on 2026-10-30, the day the source data was retrieved.
+This file is written by the build on 2026-12-08, the day the source data was retrieved.
 
 ## Sources
 
@@ -164,7 +164,7 @@ Every word of law in this repository comes from these sources. Lexifina reads th
 | `140-31` | Verordnung über das Mitberichtsverfahren und das Vernehmlassungsverfahren | 5 | 2014-09-01 to 2026-03-01 |
 | `140-32` | Verordnung über die Anhörung der Gemeinden | 2 | 2006-07-01 to 2018-01-01 |
 | `140-41-kommissionsverordnung-kov` | Verordnung über die regierungsrätlichen Kommissionen | 2 | 2015-05-01 to 2017-09-01 |
-| `140-50-vodit` | Verordnung Digitale Transformation | 2 | 2024-02-01 to 2024-03-14 |
+| `140-50-vodit` | Verordnung Digitale Transformation | 3 | 2024-02-01 to 2026-07-01 |
 | `140-51-informatikverordnung` | Verordnung über die Informatik | 2 | 2003-01-01 to 2017-03-01 |
 | `140-52` | Verordnung über das IT-Forum Kanton-Gemeinden | 1 | 2019-01-01 to 2019-01-01 |
 | `140-61` | Verordnung über das Übersetzungswesen | 2 | 2013-06-01 to 2018-01-01 |
@@ -874,19 +874,21 @@ Every word of law in this repository comes from these sources. Lexifina reads th
 | `715-111` | Verwaltungsvereinbarung zwischen dem Kanton Basel-Landschaft und der Schweizerischen Eidgenossenschaft, vertreten durch das Finanzdepartement, über die Zusammenarbeit zwischen der Polizei Basel-Landschaft und dem Grenzwachtkorps bzw. der Eidgenössischen Zollverwaltung | 2 | 2009-10-13 to 2025-01-01 |
 | `934-12-vereinbarung-sanitatsdienst` | Vereinbarung über Dienstleistungen der Sanität Basel auf dem Gebiet des Kantons Basel-Landschaft | 2 | 2014-01-01 to 2015-01-01 |
 
-The build made 1615 commits:
+The build made 1618 commits:
 
 | Commits | Kind |
 | ---: | --- |
-| 859 | first version of an act |
-| 755 | one law on its in-force day |
+| 521 | baseline texts where the record starts |
+| 1096 | named laws, court decisions and treaties |
 | 0 | changes no amendment note explains, credited to the publisher |
+| 1 | corrections to the existing record |
+| 0 | printing or layout changes |
 
 Other counts:
-- 3 commits on the branch `zukunft`: laws not yet in force on 2026-10-30.
+- 3 commits on the branch `zukunft`: laws not yet in force on 2026-12-08.
 - 32 commits dated 1 January 1970: in force before 1970, with the real day in their `In-force` trailer.
-- 2084 laws in the record.
-- 2977 tags.
+- 2085 laws in the record.
+- 2979 tags.
 
 ## Dates
 
@@ -898,13 +900,13 @@ When a law gives no date of its own, the default rule applies: Each version is d
 
 `tools/build.py` turns the corpus into this history in one pass: one commit per law, on the day it took effect. The same corpus always gives the same commit hashes. `tools/check_repo.py` reads every version back from git and compares it with the corpus. `tools/on.py` shows the law as it stood on any date. The corpus format is described in `tools/SCHEMA.md`.
 
-- Corpus: sha256 `0715856a3c327acb87e0b93781361e7398773949e7d7f0a7bf8e7ebfa5afd4a4` (17945266 bytes).
-- Builder blob hashes (`git hash-object`): `build.py` `3024ff164c261807dfc4d5b7b1b4a2cde4357da1`, `check.py` `5d719354ea4c62d240c93d2cae446307d81d9e81`, `on.py` `aff48cf1b68d50c7ba8f399ca32261871c301824`.
-- Python 3.14.4; git version 2.53.0.
+- Corpus: sha256 `f038ab1835e516828e282f1c5593125e694985f988552cbebab3cf2dc97bcc1c` (17961230 bytes).
+- Builder blob hashes (`git hash-object`): `build.py` `3ed15ed797641367480d7d9c7e1a7c0b0f34d538`, `check.py` `e340718c28cd5b0edbe37bdeab1aac31427ada66`, `on.py` `467264bb286660494d9b93836dbef5109b4fa759`.
+- Python 3.14.0; git version 2.52.0.windows.1.
 
 ## Checks
 
-1928 versions of 859 acts read back from git on the day each took effect and on the day before: 0 mismatches. Trailers: 0 commits whose trailers git cannot parse. Health: 0 merge commits on main, 0 commit dates that go backwards, 0 commits dated after the build.
+Not yet run for this build.
 
 No second build of this corpus has been compared yet.
 
@@ -920,7 +922,7 @@ No second build of this corpus has been compared yet.
 
 ## What AI did and did not do
 
-The scripts that read the sources and build this repository were written by Claude Code running Claude Opus 5.5 (`claude-opus-5-5`) under Lexifina's direction.
+The source readers and builders were developed under Lexifina's direction with coding assistants, including Claude Code and Codex.
 
 No model wrote, translated or corrected legal text. No model runs at build time. Every word of law in this repository comes from the official sources above.
 

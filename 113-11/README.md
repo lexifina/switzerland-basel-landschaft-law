@@ -1,6 +1,6 @@
 # Verordnung über das Ausstellen von Ausweisen für Schweizer Staatsangehörige
 
-SGS 113.11 · 3 versions, from 2013-06-01 (latest in force: 2020-11-15) · <https://bl.clex.ch/app/de/texts_of_law/113.11>
+SGS 113.11 · 3 versions, from 2013-06-01 (latest in force: 2026-11-09) · <https://bl.clex.ch/app/de/texts_of_law/113.11>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |

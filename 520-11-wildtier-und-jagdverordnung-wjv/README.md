@@ -1,6 +1,6 @@
 # Verordnung über den Schutz der wildlebenden Säugetiere und Vögel sowie deren Lebensräume und die Jagd
 
-Wildtier- und Jagdverordnung, WJV · 4 versions, from 2014-05-01 (latest in force: 2022-01-01) · <https://bl.clex.ch/app/de/texts_of_law/520.11>
+Wildtier- und Jagdverordnung, WJV · 4 versions, from 2014-05-01 (latest in force: 2026-11-01) · <https://bl.clex.ch/app/de/texts_of_law/520.11>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -53,5 +53,4 @@ Wildtier- und Jagdverordnung, WJV · 4 versions, from 2014-05-01 (latest in forc
 | § 47 | [art-047.md](art-047.md) | 1 | 2022-01-01 |
 | § 48 | [art-048.md](art-048.md) | 2 | 2026-11-01 |
 | § 49 | [art-049.md](art-049.md) | 2 | 2026-11-01 |
-| Gliederung | [gliederung.md](gliederung.md) | 2 | 2026-11-01 |
 | Titel und Ingress | [ingress.md](ingress.md) | 2 | 2026-11-01 |
