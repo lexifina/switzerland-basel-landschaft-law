@@ -8,9 +8,9 @@ Wie global-law misst, wie aktuell jedes Land ist: [global-law FRESHNESS.md](http
 
 ### Basel Landschaft: Systematische Sammlung (bl.clex.ch) · `switzerland/basel-landschaft/acts`
 
-- Die amtliche Quelle zuletzt gelesen und jede Vorschrift hier mit ihr abgeglichen: **2026-12-08 05:48 UTC**.
-- Vorschriften hier: 859; aktuell gegenüber der Quelle: 858; an der Quelle geändert seit der Fassung hier: 1; nicht mehr an der Quelle: 0.
-- In diesem Lesen mit der Quelle verglichen: 125 der 859 Vorschriften hier; die übrigen wurden in diesem Lesen nicht verglichen (siehe die Anmerkung der Prüfung).
-- Nicht veröffentlicht: 1 (tritt später in Kraft: 1); ohne Grund: 0.
+- Die amtliche Quelle zuletzt gelesen und jede Vorschrift hier mit ihr abgeglichen: **2026-12-09 15:42 UTC**.
+- Vorschriften hier: 859; aktuell gegenüber der Quelle: 859; an der Quelle geändert seit der Fassung hier: 0; nicht mehr an der Quelle: 0.
+- In diesem Lesen mit der Quelle verglichen: 123 der 859 Vorschriften hier; die übrigen wurden in diesem Lesen nicht verglichen (siehe die Anmerkung der Prüfung).
+- Nicht veröffentlicht: 0 (—); ohne Grund: 0.
 
 Im Einzelnen: [monitoring/](monitoring/README.md). Für Programme: [data/checks/latest.json](data/checks/latest.json).
