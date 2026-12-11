@@ -1,48 +1,25 @@
 {
- "generated": "2026-12-10T00:53:39Z",
+ "generated": "2026-12-11T15:07:53Z",
  "latest": {
   "lexwork-basel-landschaft|switzerland/basel-landschaft/acts": {
-   "attempt": 1,
-   "audit": {
-    "examples": [],
-    "match_neither": 0,
-    "match_new": 5,
-    "match_old": 0,
-    "method": "the collection's PDF of the act's current version (its pdf_link, a second rendering of the same text), its words against the words of the version held here (97% or more found = agrees)",
-    "sampled": 5,
-    "unreadable": 0
-   },
-   "census": {
-    "checked": 124,
-    "current": 859,
-    "gone": 0,
-    "held": 859,
-    "not_at_source": 0,
-    "out_of_scope": 1,
-    "pending": 0,
-    "repo": 859,
-    "source_in_scope": 859
-   },
-   "check_id": "ch-lexwork-basel-landschaft-20261210T000730Z",
+   "attempt": 8,
+   "audit": null,
+   "census": {},
+   "check_id": "ch-lexwork-basel-landschaft-20261211T150617Z",
    "commits": null,
    "corpus": "switzerland/basel-landschaft/acts",
-   "error": null,
-   "finished": "2026-12-10T00:10:45Z",
-   "flags": [
-    {
-     "detail": "1 of 208 texts differ from the source",
-     "flag": "verify-differ"
-    }
-   ],
+   "error": "RuntimeError: switzerland-basel-landschaft-law: the builder's corpus.d could not be copied from the build machine",
+   "finished": "2026-12-11T15:06:19Z",
+   "flags": [],
    "gap": 0,
-   "note": "bl.clex.ch: index of 860 acts (860 in force); held 859; 0 in force and in scope not held yet, 1 out of scope (land-use plans, concessions, directives, forms: as the builder), 0 published only as PDF; 124 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
-   "outcome": "no-change",
+   "note": null,
+   "outcome": "failed",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 132,
+   "requests": 0,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -50,36 +27,11 @@
     "changed": [],
     "removed": []
    },
-   "snapshot": "860 entries, 860 in force (bl.clex.ch)",
+   "snapshot": null,
    "source": "lexwork-basel-landschaft",
-   "started": "2026-12-10T00:07:30Z",
+   "started": "2026-12-11T15:06:17Z",
    "unexplained": 0,
-   "update": {
-    "left_for_next_check": 0,
-    "letters_check_dropped": {},
-    "new": 0,
-    "nothing_new": 0,
-    "parts": [],
-    "pdf_only": 0,
-    "re_read": 0,
-    "unreadable": 0
-   },
-   "verify": {
-    "cycle_days": 7,
-    "examples": [
-     "180 (180-gemeindegesetz-gemg): 2026-01-01"
-    ],
-    "held": 859,
-    "method": "each act compared this check (124 of 859: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from bl.clex.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
-    "not_compared": {
-     "50-verify-489.json": 49
-    },
-    "not_compared_why": "acts held from parts built by another route (not the collection's XHTML through the builder's parse), e.g. a verification pass or PDF annexes",
-    "ok": false,
-    "swept": 124,
-    "versions_checked": 208,
-    "versions_differ": 1
-   }
+   "verify": null
   }
  },
  "schema": "lexifina-check/1"
