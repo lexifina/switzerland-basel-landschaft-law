@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-14T15:08:35Z",
+ "generated": "2026-12-15T15:08:03Z",
  "latest": {
   "lexwork-basel-landschaft|switzerland/basel-landschaft/acts": {
-   "attempt": 9,
+   "attempt": 8,
    "audit": null,
    "census": {},
-   "check_id": "ch-lexwork-basel-landschaft-20261214T150621Z",
+   "check_id": "ch-lexwork-basel-landschaft-20261215T150617Z",
    "commits": null,
    "corpus": "switzerland/basel-landschaft/acts",
    "error": "RuntimeError: switzerland-basel-landschaft-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-14T15:06:24Z",
+   "finished": "2026-12-15T15:06:19Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "lexwork-basel-landschaft",
-   "started": "2026-12-14T15:06:21Z",
+   "started": "2026-12-15T15:06:17Z",
    "unexplained": 0,
    "verify": null
   }
