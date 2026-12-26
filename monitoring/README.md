@@ -6,7 +6,7 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Basel Landschaft: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-22 15:06 UTC, Basel Landschaft: Systematische Sammlung (bl.clex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-26 21:24 UTC, Basel Landschaft: Systematische Sammlung (bl.clex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
@@ -18,6 +18,9 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-26 21:24](checks/2026-12.md#ch-lexwork-basel-landschaft-20261226t212425z) | lexwork-basel-landschaft | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-23 08:09](checks/2026-12.md#ch-lexwork-basel-landschaft-20261223t080905z) | lexwork-basel-landschaft | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-23 05:19](checks/2026-12.md#ch-lexwork-basel-landschaft-20261223t051944z) | lexwork-basel-landschaft | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-22 15:06](checks/2026-12.md#ch-lexwork-basel-landschaft-20261222t150646z) | lexwork-basel-landschaft | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-22 14:09](checks/2026-12.md#ch-lexwork-basel-landschaft-20261222t140924z) | lexwork-basel-landschaft | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-22 13:09](checks/2026-12.md#ch-lexwork-basel-landschaft-20261222t130903z) | lexwork-basel-landschaft | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
@@ -122,9 +125,6 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 | [2026-11-29 05:34](checks/2026-11.md#ch-lexwork-basel-landschaft-20261129t053445z) | lexwork-basel-landschaft | 276 | 0 | 1 | 0 | 1 (0) | Änderungen gefunden `verify-differ` | — |
 | [2026-11-28 05:42](checks/2026-11.md#ch-lexwork-basel-landschaft-20261128t054239z) | lexwork-basel-landschaft | 266 | 0 | 1 | 0 | 1 (0) | Änderungen gefunden `verify-differ` | — |
 | [2026-11-27 05:43](checks/2026-11.md#ch-lexwork-basel-landschaft-20261127t054352z) | lexwork-basel-landschaft | 334 | 0 | 0 | 0 | 0 (0) | keine Änderung `verify-differ` | — |
-| [2026-11-26 05:42](checks/2026-11.md#ch-lexwork-basel-landschaft-20261126t054238z) | lexwork-basel-landschaft | 268 | 0 | 0 | 0 | 0 (0) | keine Änderung `verify-differ` | — |
-| [2026-11-25 05:52](checks/2026-11.md#ch-lexwork-basel-landschaft-20261125t055227z) | lexwork-basel-landschaft | 408 | 0 | 1 | 0 | 1 (0) | Änderungen gefunden `verify-differ` | — |
-| [2026-11-24 11:54](checks/2026-11.md#ch-lexwork-basel-landschaft-20261124t115446z) | lexwork-basel-landschaft | 482 | 0 | 0 | 0 | 1 (0) | keine Änderung `verify-differ` | — |
 
 ## Selbst prüfen
 
